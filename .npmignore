@@ -1,0 +1,28 @@
+# Source files
+src/
+
+# Development files
+tsconfig.json
+rollup.config.js
+.eslintrc.js
+jest.config.js
+
+# Examples
+examples/
+
+# IDE
+.vscode/
+.idea/
+
+# Tests
+**/*.test.*
+**/*.spec.*
+
+# Development dependencies
+node_modules/
+
+# Environment
+.env*
+
+# Logs
+*.log
